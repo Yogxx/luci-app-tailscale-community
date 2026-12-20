@@ -16,7 +16,7 @@ jobs:
           - name: "snapshot (APK)"
             version: "snapshot"
             pkg_format: apk
-            sdk_url: "https://downloads.openwrt.org/snapshots/targets/x86/64/openwrt-sdk-x86-64_gcc-14.4.0_musl.Linux-x86_64.tar.zst"
+            sdk_url: "https://downloads.openwrt.org/snapshots/targets/x86/64/openwrt-sdk-x86-64_gcc-15.3.0_musl.Linux-x86_64.tar.zst"
           - name: "24.10.8 (IPK)"
             version: "24.10.8"
             pkg_format: ipk
